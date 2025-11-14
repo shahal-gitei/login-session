@@ -1,0 +1,125 @@
+*,
+*:before,
+*:after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #0d0d0d, #000);
+  font-family: "Poppins", sans-serif;
+}
+
+form {
+  width: 380px;
+  padding: 50px 40px;
+  background: rgba(20, 20, 20, 0.85);
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.2);
+  border: 1px solid rgba(0, 255, 255, 0.3);
+  backdrop-filter: blur(12px);
+  text-align: center;
+  transition: 0.4s ease-in-out;
+}
+
+form:hover {
+  box-shadow: 0 0 40px rgba(0, 255, 255, 0.5);
+  border-color: cyan;
+}
+
+form h3 {
+  font-size: 30px;
+  font-weight: 600;
+  color: cyan;
+  margin-bottom: 25px;
+  text-shadow: 0 0 10px cyan;
+}
+
+label {
+  display: block;
+  text-align: left;
+  font-size: 15px;
+  color: #b9b9b9;
+  margin-top: 25px;
+}
+
+input {
+  width: 100%;
+  height: 45px;
+  margin-top: 10px;
+  padding: 0 12px;
+  background: transparent;
+  border: 1px solid rgba(0, 255, 255, 0.4);
+  border-radius: 8px;
+  color: #fff;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: cyan;
+  box-shadow: 0 0 8px cyan;
+}
+
+::placeholder {
+  color: rgba(200, 200, 200, 0.7);
+}
+
+button {
+  margin-top: 40px;
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #00ffff, #007bff);
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: 600;
+  color: #000;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #00bcd4, #2196f3);
+  box-shadow: 0 0 20px cyan;
+}
+
+.social {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.social div {
+  width: 45px;
+  height: 45px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid rgba(0, 255, 255, 0.3);
+  color: cyan;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.social div:hover {
+  background: cyan;
+  color: #000;
+  box-shadow: 0 0 15px cyan;
+}
+
+p {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #ff4d4d;
+}

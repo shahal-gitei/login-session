@@ -1,0 +1,19 @@
+{
+  "name": "login-session",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "Nishad MP",
+  "license": "ISC",
+  "description": "This is a login page with session mangment to learn about node and backend workings",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "nocache": "^4.0.0"
+  }
+}

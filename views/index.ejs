@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="/home-style.css" />
+</head>
+<body>
+  <div>
+    <h2>Welcome, <%= user %>!</h2>
+    <p>You have successfully logged in.</p>
+  </div>
+  <form action="/logout" method="GET">
+    <button type="submit">Sign Out</button>
+  </form>
+</body>
+</html>
